@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta name="description" content="Cozy Brew Co. Website ">
+        <meta name="author" content="Sara Wharff">
+        <title>Cozy Brew Co.</title>
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+   
+   <!-- Bootstrap v5.3.7 -->
+   <!-- LOAD BOOTSTRAP CSS - DO NOT DELETE -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+		<link href="https://fonts.googleapis.com/css2?family=Croissant+One&family=Lexend+Deca:wght@100..900&display=swap" rel="stylesheet">
+   <!-- END LOADING BOOTSTRAP CSS -->
+
+      
+    <!-- Custom styles -->
+    <link href="custom.css" rel="stylesheet">
+
+	<!--Google Fonts-->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Croissant+One&display=swap" rel="stylesheet">	
+	<!--End Google Fonts-->	
+		
+    </head>
+	
+    <body>
+	<div id="page-top"></div>
+		
+        <!-- Navigation-->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top" id="mainNav">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#page-top"> 
+					<img src="assets/cozybrewcologoandtextcaps.svg" alt="Cozy Brew Co.">
+				</a>
+				
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#welcome">Welcome</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#merch">Merch</a></li>
+						<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+						<li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+		
+		
+		
+        <!-- Header-->
+        <header class="parallax">
+<!--			<img src="assets/tancozybrewcologo.svg">-->
+			<h1>Cozy Brew Co.</h1>
+        </header>
+		
+		<!-- Welcome-->
+        <section class= "row" id="welcome">
+				<div class="col-md-7">
+					<h2>Brewed for Comfort, Served with Care.</h2>
+					<a href="#about" class="btn btn-outline-dark btn-custom">About Us</a>
+			    </div> <!--end welcome text col-->
+			
+			    <div class="col-md-5">
+					<!-- photo carousel-->
+					<div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+					  <div class="carousel-inner">
+						<div class="carousel-item active">
+						  <img src="assets/latteart.jpg" class="d-block w-100" alt="Latte Art Photo">
+						</div>
+						<div class="carousel-item">
+						  <img src="assets/cafecase.jpg" class="d-block w-100" alt="Cafe Case Photo">
+						</div>
+						<div class="carousel-item">
+						  <img src="assets/frothingmilk.jpg" class="d-block w-100" alt="Barista Frothing Milk Photo">
+						</div>
+						<div class="carousel-item">
+						  <img src="assets/groupof3.png" class="d-block w-100" alt="Inside of Cafe Photo">
+						</div>
+					  </div>
+					  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+						<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+						<span class="visually-hidden">Previous</span>
+					  </button>
+					  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+						<span class="carousel-control-next-icon" aria-hidden="true"></span>
+						<span class="visually-hidden">Next</span>
+					  </button>
+					</div>	
+				    <!-- end photo carousel-->
+			    </div> <!--end welcome carousel col -->
+        </section>
+		
+		
+		
+       <!-- Menu section-->
+       <section class="row bg-light" id="menu">
+		  <div class="col-md-12">
+
+			<h2>Menu</h2> 
+			  
+			<ul class="nav nav-underline justify-content-center" role="tablist">
+			  <li class="nav-item">
+				<a class="nav-link active" id="nav-home-tab" data-bs-toggle="tab" href="#nav-drinks" role="tab" aria-controls="nav-drinks" aria-selected="true">Drinks</a>
+			  </li>
+			  <li class="nav-item">
+				<a class="nav-link" id="nav-profile-tab" data-bs-toggle="tab" href="#nav-food" role="tab" aria-controls="nav-food" aria-selected="false">Food</a>
+			  </li>
+			</ul>
+
+			<div class="tab-content">
+			  <div class="tab-pane fade show active" id="nav-drinks" role="tabpanel" aria-labelledby="nav-home-tab">
+				<div class ="row">
+				<div class="col-md-12 menuitems">
+					 <div class= "name">
+						<ul>
+						  <li>Americano
+							 <p class="item-desc">Espresso diluted with hot water.</p>
+						  </li>
+						  <li>Cappuccino
+							 <p class="item-desc">Espresso with steamed milk and a tick layer of foam.</p>
+						  </li>
+						  <li>Cafe Latte
+							 <p class="item-desc">Espresso with steamed milk and light foam.</p>
+						  </li>
+						  <li>Espresso
+							 <p class="item-desc">A strong, shot of coffee with crema.</p>
+						  </li>
+						  <li>Mocha
+							 <p class="item-desc">Espresso with chocolate and steamed milk, topped with whipped cream.</p>
+						  </li>
+						  <li>Matcha
+							 <p class="item-desc">Finely ground green tea whisked with steamed milk.</p>
+						  </li>
+						  <li>Tea
+							 <p class="item-desc">A selection of black, green, or herbal teas served hot or iced.</p>
+						  </li>
+						  <li>Fresh-Squeezed Juice
+							 <p class="item-desc">Refreshing juice made daily from oranges, Lemons, or seasonal fruits.</p>
+						  </li>
+						</ul>
+					  </div>
+					  <div class= "price">
+						<ul>
+						  <li>$3.50</li>
+						  <li>$4.25</li>
+						  <li>$4.50</li>
+						  <li>$3.00</li>
+						  <li>$4.50</li>
+						  <li>$4.50</li>
+						  <li>$3.00</li>
+						  <li>$4.00</li>
+						</ul>
+					  </div>
+					</div> <!--end drinks col -->
+			    </div> <!--end drinks row -->	 
+			  </div>
+				
+			  <div class="tab-pane fade" id="nav-food" role="tabpanel" aria-labelledby="nav-profile-tab">
+				 <div class ="row">
+					<div class="col-md-12 menuitems">
+					 <div class= "name">
+						<ul>
+						  <li>Croissant
+							 <p class="item-desc">Flaky, buttery French pastry.</p>
+						  </li>
+						  <li>Muffin
+							 <p class="item-desc">Soft, sweet muffin available in blueberry, chocolate chip, or seasonal flavors.</p>
+						  </li>
+						  <li>Bagel with Cream Cheese
+							 <p class="item-desc">Toasted plain or sesame bagel served with whipped cream cheese.</p>
+						  </li>
+						  <li>Avocado Toast
+							 <p class="item-desc">Sourdough toast topped with smashed avocado, olive oil, and chili flakes.</p>
+						  </li>
+						  <li>Scone
+							 <p class="item-desc">Crumbly pastry served warm with butter or jam.</p>
+						  </li>
+						  <li>Breakfast Sandwich
+							 <p class="item-desc">Egg, melted cheese, and your choice of bacon or sausage on a toasted brioche bun.</p>
+						  </li>
+						  <li>Mini Quiche
+							 <p class="item-desc">Individual-sized quiche filled with savory custard, cheese, and seasonal vegetables.</p>
+						  </li>
+						</ul>
+					  </div>
+					  <div class= "price">
+						<ul>
+						  <li>$3.50</li>
+						  <li>$3.25</li>
+						  <li>$3.00</li>
+						  <li>$6.00</li>
+						  <li>$3.50</li>
+						  <li>$6.00</li>
+						  <li>$5.25</li>
+						</ul>
+					  </div>
+					</div> <!--end food col --> 
+			    </div> <!--end food row -->  
+			  </div>
+			</div>
+
+		  </div> <!-- end menu col-->
+		</section>
+
+		
+		
+		
+        <!-- Merch section-->
+        <section class= "row" id="merch">
+             <div class="col-md-7">
+				 
+				 
+			       <!--Modals-->
+					<div class="modal" id="mug-modal" tabindex="-1">
+					  <div class="modal-dialog modal-dialog-centered">
+						<div class="modal-content modal-bg">
+						  <div class="modal-header">
+							<h5 class="modal-title">Cozy Brew Co. Mug</h5>
+							<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+						  </div>
+						  <div class="modal-body">
+								 <div class="modal-body">
+									  <div class="container-fluid">
+										<div class="row">
+										  <div class="col-md-6">
+										  <img src="assets/transparentmug.png" class="img-card" alt="Cozy Brew Co. Mug Photo">
+										  </div>
+										  <div class="col-md-6 card-text"><p>Our Cozy Brew Co. Mug is crafted from ceramic and designed for everyday use, exuding timeless simplicity. Each cup holds the perfect pour of your favorite brew, keeping warmth in your hands and calm in your day.</p> </div>
+										</div>
+									  </div>
+									</div>
+						   </div>
+						   <div class="modal-footer">
+							 <small class="text-body-secondary">$15.00</small>
+							<button type="button" class="btn btn-outline-dark" data-bs-container="body" data-bs-toggle="popover" data-bs-placement="right" data-bs-content="Success!">Add To Cart</button>
+						   </div>
+						</div>
+					  </div>
+					</div>
+				 
+					<div class="modal" id="tee-modal" tabindex="-1">
+					  <div class="modal-dialog modal-dialog-centered">
+						<div class="modal-content modal-bg">
+						  <div class="modal-header">
+							<h5 class="modal-title">Cozy Brew Co. Tee</h5>
+							<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+						  </div>
+						  <div class="modal-body">
+								 <div class="modal-body">
+									  <div class="container-fluid">
+										<div class="row">
+										  <div class="col-md-6">
+										  <img src="assets/transparenttee.png" class="img-card" alt="Cozy Brew Co. Tee Photo">
+										  </div>
+										  <div class="col-md-6 card-text"><p>Soft, simple, and made for coffee lovers, the Cozy Brew Co. Tee features our signature logo, perfect for lazy mornings, café hangs, or weekend wanderings.</p> </div>
+										</div>
+									  </div>
+									</div>
+						   </div>
+						   <div class="modal-footer">
+							 <small class="text-body-secondary">$30.00</small>
+							<button type="button" class="btn btn-outline-dark" data-bs-container="body" data-bs-toggle="popover" data-bs-placement="right" data-bs-content="Success!">Add To Cart</button>
+						   </div>
+						</div>
+					  </div>
+					 </div>				 
+				 
+				 	 <div class="modal" id="tote-modal" tabindex="-1">
+					  <div class="modal-dialog modal-dialog-centered">
+						<div class="modal-content modal-bg">
+						  <div class="modal-header">
+							<h5 class="modal-title">Cozy Brew Co. Tote</h5>
+							<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+						  </div>
+						  <div class="modal-body">
+								 <div class="modal-body">
+									  <div class="container-fluid">
+										<div class="row">
+										  <div class="col-md-6">
+										  <img src="assets/transparenttote.png" class="img-card" alt="Cozy Brew Co. Tote Photo">
+										  </div>
+										  <div class="col-md-6 card-text"><p>Our Cozy Brew Co. Tote is spacious and sturdy. Ideal for market days, coffee runs, or tossing in your everyday essentials — it’s a wearable reminder to slow down and savor the slow, mindful moments while on the move.</p> </div>
+										</div>
+									  </div>
+									</div>
+						   </div>
+						   <div class="modal-footer">
+							 <small class="text-body-secondary">$25.00</small>
+							<button type="button" class="btn btn-outline-dark" data-bs-container="body" data-bs-toggle="popover" data-bs-placement="right" data-bs-content="Success!">Add To Cart</button>
+						   </div>
+						</div>
+					   </div>
+					  </div>		
+				    <!--End Modals-->
+				 			 
+				<!--Cards-->
+				<div class= "container">
+					<div class="row row-cols-1 row-cols-md-3 g-4">
+					  <div class="col">
+						<div class="card" data-bs-toggle="modal" data-bs-target="#mug-modal">
+						  <img src="assets/transparentmug.png" class="card-img-top" alt="Cozy Brew Co. Mug Photo">
+						  <div class="card-body">
+							<h5 class="card-title">Cozy Brew Co. Mug</h5>
+						  </div>
+						  <div class="card-footer">
+							<small class="text-body-secondary">$15.00</small>
+						  </div>
+						</div>
+					  </div>
+						
+					  <div class="col">
+						<div class="card" data-bs-toggle="modal" data-bs-target="#tee-modal">
+						  <img src="assets/transparenttee.png" class="card-img-top" alt="Cozy Brew Co. Tee Photo">
+						  <div class="card-body">
+							<h5 class="card-title">Cozy Brew Co. Tee</h5>
+						  </div>
+						  <div class="card-footer">
+							<small class="text-body-secondary">$30.00</small>
+						  </div>
+						</div>
+					  </div>
+						
+					  <div class="col">
+						<div class="card" data-bs-toggle="modal" data-bs-target="#tote-modal">
+						  <img src="assets/transparenttote.png" class="card-img-top" alt="Cozy Brew Co. Tote Photo">
+						  <div class="card-body">
+							<h5 class="card-title">Cozy Brew Co. Tote</h5>
+						  </div>
+						  <div class="card-footer">
+							<small class="text-body-secondary">$25.00</small>
+						  </div>
+						</div>
+					  </div>
+					</div>
+				</div> 
+				<!--End Cards-->  
+				 
+			</div> <!--end merch card col-->
+			<div class="col-md-5 merch-text"> 
+				<h2>Merchandise</h2>
+				<h3>Bring the warmth of Cozy Brew Co. wherever you go. Our mugs, tees, and totes are made for slow mornings and simple living.</h3>
+			</div> <!--end merch text col-->
+			
+        </section>
+		
+		
+		<!-- About section-->
+		<section class= "row bg-light" id="about">
+			
+             <div class="col-md-7 about-text">
+				 <h2>About Us</h2>
+				 <p>We opened Cozy Brew Co. with one goal in mind: to create a cozy spot where everyone feels at home. Inspired by the comfort of warm mugs, natural textures, and a touch of nature, our café is a gathering place for great coffee and good company. <br>
+				 Every cup we brew is made with care, using responsibly sourced beans from farms that share our love for both craft and the earth. <br>
+				 Whether you’re curled up with a book, meeting a friend, or just pausing between the day’s moments, Cozy Brew Co. is your spot to unwind and reconnect with yourself, with others, and with the world around you.
+				 </p>
+			 </div> <!--end about story col -->
+			
+			 <div class="col-md-5">
+				 <img src="assets/swingsign.png" class="w-100 object-fit-cover" alt="Cozy Brew Co. Sign">
+			 </div> <!--end photo col-->
+			
+        </section>
+		
+		 <!-- Contact section-->
+		<section class= "row" id="contact">
+				 
+			 <div class="col-md-5"> 
+				 <div class= "container">
+				 <div class="mb-3">
+				  <label for="exampleFormControlInput1" class="form-label">Email address</label>
+				  <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+				</div>
+				<div class="mb-3">
+				  <label for="exampleFormControlTextarea1" class="form-label">Enter Message</label>
+				  <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+				</div>
+			    </div>
+			 </div> <!--end conact input col--> 
+			
+			 <div class="col-md-7">
+				<h2>Contact Us</h2>
+				 <h3>Have questions or concerns? We’re here to help!</h3>
+			 </div> <!--end conact text col-->
+				 
+				 
+        </section>
+		
+		
+		
+		
+        <!-- Footer-->
+        <footer class="py-5 bg-dark">
+            <div class="container px-4">
+				<p class="m-0 text-center copyright-text">Copyright &copy; Cozy Brew Co.</p></div>
+        </footer>
+
+
+
+
+
+        <!-- LOAD BOOTSTRAP 5.3.7 JAVASCRIPT - DO NOT DELETE -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+        <!-- END LOADING BOOTSTRAP JAVASCRIPT -->
+        <!-- JAVASCRIPT THAT MAKES THE SCROLLING MAGIC HAPPEN - DO NOT DELETE -->
+        <script src="js/scripts.js"></script>
+        <!-- END LOADING JAVASCRIPT -->
+		<script>
+			const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]');
+  			const popoverList = [...popoverTriggerList].map(popoverTriggerEl => new bootstrap.Popover(popoverTriggerEl));
+		</script>
+    </body>
+</html>
+
+<!--chat gpt used to generate descriptions-->
